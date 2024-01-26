@@ -4,7 +4,7 @@
 
 This is a morphological chart of the playerslist component. This helps to discover alternative options and combinations which can improve the initial design.
 
-![5A3FCE58-CF3E-48D4-ABD6-7725F7F4E885_1_105_c](https://github.com/luukbrauckmann/dont-repeat-yourself-component-building-block/assets/47314813/a41fbfc3-0eaa-475e-88dd-0eab6427415f)
+![E841E922-CD5E-43CC-85BF-AB0E993B60E0_1_105_c](https://github.com/luukbrauckmann/dont-repeat-yourself-component-building-block/assets/47314813/bd130012-053e-43b2-88d7-6fe5d250af95)
 
 ## Breakdown
 
